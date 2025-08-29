@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calculadora com modo claro e escuro"> <!-- Descrição -->
+    <link rel="stylesheet" href="styles.css">
+    <title>Calculadora Inteligente com Dark Mode</title> <!-- Título mais descritivo -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧮</text></svg>"> <!-- Icone que vai na aba do navegador -->
+</head>
+<body>
+    <div class="container" role="main"> 
+        <div class="calculator dark" id="calculator"> <!-- Adicionado ID para seleção JS -->
+            <button class="theme-toggler active" aria-label="Alternar tema"> <!-- Melhorado para button e acessibilidade -->
+                <span class="toggler-icon" aria-hidden="true">🌓</span> <!-- Ícone visível -->
+            </button>
+            
+            <div class="display-screen" role="status" aria-live="polite"> 
+                <div id="display" class="display-content"></div> <!-- Lugar onde os números serão adicionados -->
+            </div>
+            
+            <div class="buttons">
+                <!-- Substituí a tabela por divs para melhor semântica e flexibilidade -->
+                <div class="button-row">
+                    <button class="btn-operator" id="clear" aria-label="Limpar">C</button>
+                    <button class="btn-operator" id="backspace" aria-label="Apagar">&larr;</button>
+                    <button class="btn-operator" id="(" aria-label="Abrir parêntese">(</button>
+                    <button class="btn-operator" id=")" aria-label="Fechar parêntese">)</button>
+                </div>
+                <div class="button-row">
+                    <button class="btn-number" id="7">7</button>
+                    <button class="btn-number" id="8">8</button>
+                    <button class="btn-number" id="9">9</button>
+                    <button class="btn-operator" id="/" aria-label="Dividir">&divide;</button>
+                </div>
+                <div class="button-row">
+                    <button class="btn-number" id="4">4</button>
+                    <button class="btn-number" id="5">5</button>
+                    <button class="btn-number" id="6">6</button>
+                    <button class="btn-operator" id="*" aria-label="Multiplicar">&times;</button>
+                </div>
+                <div class="button-row">
+                    <button class="btn-number" id="1">1</button>
+                    <button class="btn-number" id="2">2</button>
+                    <button class="btn-number" id="3">3</button>
+                    <button class="btn-operator" id="-" aria-label="Subtrair">-</button>
+                </div>
+                <div class="button-row">
+                    <button class="btn-number" id="0">0</button>
+                    <button class="btn-number" id="." aria-label="Ponto decimal">.</button>
+                    <button class="btn-operator" id="equal" aria-label="Igual">=</button>
+                    <button class="btn-operator" id="+" aria-label="Somar">+</button>
+                </div>
+            </div>
+        </div> 
+    </div>
+    <script src="./script.js" defer></script> <!-- Adicionado defer para melhor performance -->
+</body>
+</html>

@@ -1,0 +1,193 @@
+/* CSS da Calculadora */
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; /* Inclui bordas e padding no tamanho total dos elementos */
+    outline: 0; /* Remover a linha de contorno dos elementos focados */
+    transition: all 0.5s ease; /* Transição suave para todas as propriedades */
+}
+
+body{ /* Estilos do body da pagina */
+    font-family: sans-serif; /* Determina o estilo de fonte do "body"*/
+    background-image: linear-gradient(to bottom right, rgba(79, 51, 176, 1.0), rgba(210, 53, 165)); /* Define a imagem de fundo do "body" */
+}
+
+.container{ /* Estilos para o container */
+    height: 100vh; /* Altuta de 100 viewport height */
+    width: 100vw; /* Largura de 100 viewport width */
+    display: grid; /* Determina que o container será exibido na forma de grid, isto é, grade */
+    place-items: center; /* place-items = align-items + justify-content */
+    /* Alinha os items e justifica o conteúdo ao mesmo tempo */
+}
+
+.calculator{ /* Estilos para calculadora*/
+    position: relative; /* Determina que o tipo de posicionamento de "calculator" será relativo à sua posição normal do fluxo da página */
+    /* Estabele a altura e a largura como automaticas */
+    height: auto; 
+    width: auto;
+    padding: 20px; /* Determina o espaço interno entre os elementos como de 20px para todos os lados */
+    border-radius: 20px; /* Arredonda a borda em 20px */
+    box-shadow: 0px 0px 15px 15px #2c2b2b; /* Cria um box-shadow (sombras dentro do elemento) */
+}
+
+.theme-toggler{ /* Estilos para o botão de troca de tema */
+    position: absolute; /* posição absoluta em relação ao primeiro ancestral */
+    top: 30px; /* descolamento de 30px em cima */
+    right: 30px; /* descolamento de 30px na direita */
+    color: #fff; /* Estabelece sua cor como branca */
+    cursor: pointer; /* cursor vira um ponteiro ao ser inserido em cima do elementos */
+    z-index: 1; /* Estabelece a ordem de empilhamento do botão -> "funciona como um nível de profundidade" -> Elemento não deve ter position staticw */
+    width: 22px;
+    height: 30px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 50%; /* Transforma o botão em um círculo perfeito */
+    display: flex; /* Ativa o layout em flex box */
+    justify-content: center; /* Justifica o conteúdo ao centro */
+    transition: all 0.3s ease; /* Adiciona uma transição suave */
+    margin-right: 25px;
+}
+
+.theme-toggler:hover{
+    background: rgba(0, 0, 0, 0.2); /* Muda seu background ao posicionar o cursor em cima dele */
+}
+
+.theme-toggler:active{
+    color: #333; /* Muda sua cor ao ser ativado, isto é, cliclado */
+}
+
+/* ::before -> pseudoelemento, que cria um elemento visual antes do conteúdo real do botão */
+.theme-toggler:active::before{
+    content: ""; /* Cria o contéudo do ::before para o pseudoelemento aparecer */
+    height: 30px;
+    width: 30px;
+    position: absolute; /* Posiciona o elemento de forma absoluta (fora) ao fluxo da página */
+    /* Move a elemento até o centro */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* Centraliza horizontalmente */
+    border-radius: 50%; /* Transforma o elemento em um círculo perfeito */
+    background-color: #333; /* Cor de fundo (background) como preta */
+    z-index: -1; /* Coloca o elemento atrás do conteúdo */
+} 
+
+
+#display{ /* Estilos para o display -> Onde os números serão colcoados */
+    margin: 0 10px; /* MArgem horizontal de 10px na direita e na esquerda */
+    height: 150px; /* ALtura fixa de 150px */
+    width: auto; /* Largura automática -> Depende do conteúdo */
+    max-width: 270px; /* Largura máxima */
+    display: flex; /* Ativa o flex-box */
+    align-items: center; /* Alinha verticalmente o conteúdo ao centro (eixo y) */
+    justify-content: center; /* Alinha horizontalmente o conteúdo ao centro (eixo x) */
+    font-size: 35px; /* Tamanho da font */
+    margin-bottom: 30px; /* Margem de 20px em baixo */
+    overflow-x: scroll; /* Estabelece rolagem horizontal */
+    color: #fff; /* Cor do texto branca */
+    padding: 10px; /* Espaçamento intero de 10px em todos os lados */
+    border: 1px solid rgba(136, 136, 136, 0.2); /* Borda sutil em volta do display */
+    box-shadow: 0px 0px 15px 15px rgba(95, 95, 95, 0.2);
+}
+
+/* Estilos para barra de rolagem */
+#display::-webkit-scrollbar{
+    height: 6px;
+}
+
+/* track = fundo do scrollbar*/
+#display::-webkit-scrollbar-track{
+    background: rgba(189, 189, 189, 0.2);
+    border-radius: 10px;
+}
+
+/* thumb = parte arrastável */
+#display::-webkit-scrollbar-thumb{
+    background: #888;
+    border-radius: 10px;
+}
+
+/* Thumb ao arrastar o mouse */
+#display::-webkit-scrollbar-thumb:hover{
+    background: #555;
+}
+
+/* Estilos dos botões*/
+button{
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 3px;
+    margin: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 200ms ease;
+}
+
+button:hover{
+    transform: scale(1.1,1.1);
+    background-color: #c9c9c9;
+}
+
+button#equal{
+    height: 60px;
+}
+
+/* Light Theme */
+.calculator{
+    background-color: #fff;
+}
+
+.calculator #display{
+    color: #527077;
+}
+
+.calculator button#clear{
+    background-color: #ffd5d8;
+    color: #fc4552;
+}
+
+.calculator button.btn-number{
+    background-color: #c3eaff;
+    color: #000000;
+}
+
+.calculator button.btn-operator{
+    background-color: #ffd0fb;
+    color: #f967f3;
+}
+
+
+/* Dark Theme */
+.calculator.dark{
+    background-color: #071115;
+}
+
+.calculator.dark #display{
+    color: #f8fafb;
+}
+
+.calculator.dark button#clear{
+    background-color: #2d141e;
+    color: #bd3740;
+}
+
+.calculator.dark button.btn-number{
+    background-color: #1b2f38;
+    color: #f8fafb;
+}
+
+.calculator.dark button.btn-operator{
+    background-color: #1b2f38;
+    color: #f8fafb;
+}
+
+
+.calculator.dark button.btn-equal{
+    background-color: #223323;
+    color: #ffffff;
+}
+
+.toggler-icon{
+    top: auto;
+}
