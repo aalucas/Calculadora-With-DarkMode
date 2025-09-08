@@ -14,7 +14,8 @@ Teclado virtual e suporte ao teclado físico.
 
 📸 Demonstração
 
-<img width="600" height="800" alt="calc1" src="https://github.com/user-attachments/assets/4f879968-3e45-4403-9fa9-b2d85b5f1c40" /> <img width="600" height="800" alt="calc2" src="https://github.com/user-attachments/assets/ba46bf20-abed-4932-9bc3-34d2d6b88c25" />
+<img width="300" height="500" alt="calc1" src="https://github.com/user-attachments/assets/4f879968-3e45-4403-9fa9-b2d85b5f1c40" /> 
+<img width="300" height="500" alt="calc2" src="https://github.com/user-attachments/assets/ba46bf20-abed-4932-9bc3-34d2d6b88c25" />
 
 🛠️ Tecnologias Utilizadas
 
