@@ -14,8 +14,7 @@ Teclado virtual e suporte ao teclado físico.
 
 📸 Demonstração
 
-<img width="600" height="800" alt="calc1" src="https://github.com/user-attachments/assets/4f879968-3e45-4403-9fa9-b2d85b5f1c40" />
-<img width="600" height="800" alt="calc2" src="https://github.com/user-attachments/assets/ba46bf20-abed-4932-9bc3-34d2d6b88c25" />
+<img width="600" height="800" alt="calc1" src="https://github.com/user-attachments/assets/4f879968-3e45-4403-9fa9-b2d85b5f1c40" /> <img width="600" height="800" alt="calc2" src="https://github.com/user-attachments/assets/ba46bf20-abed-4932-9bc3-34d2d6b88c25" />
 
 🛠️ Tecnologias Utilizadas
 
@@ -29,6 +28,4 @@ JavaScript (ES6+) → Lógica da calculadora e Dark Mod
 
 Este projeto está sob a licença MIT. Sinta-se livre para usá-lo e modificá-lo.
 
-📦 Instalação e Uso
 
-git clone https://github.com/aalucas/Calculadora-With-DarkMode.git
